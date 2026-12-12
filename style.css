@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    text-align: center;
+    margin: 0;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    padding: 30px;
+}
+
+section {
+    padding: 50px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
